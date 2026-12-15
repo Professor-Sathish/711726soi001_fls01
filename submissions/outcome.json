@@ -6,12 +6,12 @@
     {
       "id": "web-basics",
       "title": "I can explain what happens between a browser and a web server",
-      "state": "practising",
+      "state": "can_do",
       "modules": [
         {
           "module_id": "m1-web",
           "title": "How the web works, and your first Flask app",
-          "done": false
+          "done": true
         }
       ]
     },
@@ -23,7 +23,7 @@
         {
           "module_id": "m1-web",
           "title": "How the web works, and your first Flask app",
-          "done": false
+          "done": true
         },
         {
           "module_id": "m2-routes",
@@ -146,14 +146,14 @@
       ]
     }
   ],
-  "skills_can_do": 0,
+  "skills_can_do": 1,
   "checkpoints": [
     {
       "module_id": "m1-web",
       "title": "How the web works, and your first Flask app",
-      "best_percent": null,
+      "best_percent": 85,
       "needed_percent": 60,
-      "passed": false
+      "passed": true
     },
     {
       "module_id": "m2-routes",
@@ -191,7 +191,7 @@
       "passed": false
     }
   ],
-  "modules_complete": 0,
+  "modules_complete": 1,
   "modules_total": 6,
   "project": {
     "id": "campus-events",

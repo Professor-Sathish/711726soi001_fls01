@@ -3,22 +3,26 @@
   "content_id": "flask-from-zero",
   "content_version": "1.0.0",
   "course_commit": "cc6913a45d6c647962e3a04c267570dba1f61629",
-  "generated_at": "2026-12-15T07:05:41Z",
+  "generated_at": "2026-12-15T07:10:07Z",
   "installation_id": "a09ec022-a633-478c-a1ee-9a21926531c0",
   "integrity_flags": [],
-  "log_head_hash": "17013984cd482407ea9854a5a5b9b9e789be1a2044445179efbf0b685d31f40e",
-  "log_head_seq": 11,
-  "previous_commit": "e280caebea55f8c6af10b2ba97a47703b175ea67",
-  "previous_snapshot_hash": "97b774f26cd82e5894690aa81574ea4dc2ea0c0028026fa0faa37e61beae68f8",
+  "log_head_hash": "ce9e52d1e3e81c1df148cd216ed16f76d5f45451aec53060fa76aff9b0183688",
+  "log_head_seq": 21,
+  "previous_commit": "c1afb43b334a7cf99a9d566b9a860c6398c3a778",
+  "previous_snapshot_hash": "b1a22b74e3ec5ae77921f091ab9788f1be52da42abbf2afaace3ff51c9e6247a",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "1bbc15ab-ef9d-4d66-b5b5-6a7ec0229da5",
+  "snapshot_id": "6ec72301-7537-4c00-a3a1-d5d44c5c8f6c",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
       {
         "earned_at": "2026-12-15T07:02:09Z",
         "id": "first_steps"
+      },
+      {
+        "earned_at": "2026-12-15T07:10:04Z",
+        "id": "module_complete"
       }
     ],
     "modules": [
@@ -108,7 +112,10 @@
         ],
         "activities_passed": 9,
         "activities_total": 9,
-        "best_assessment": null,
+        "best_assessment": {
+          "max": 7000,
+          "score": 6000
+        },
         "module_id": "m1-web"
       },
       {
@@ -458,7 +465,7 @@
         "module_id": "m6-real-app"
       }
     ],
-    "xp_total": 99
+    "xp_total": 100
   },
   "work_files": []
 }
