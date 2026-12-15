@@ -3,21 +3,21 @@
   "content_id": "flask-from-zero",
   "content_version": "1.0.0",
   "course_commit": "cc6913a45d6c647962e3a04c267570dba1f61629",
-  "generated_at": "2026-12-15T06:48:50Z",
-  "installation_id": "c4917fd9-e74a-4e1e-a7b3-d739664a1d35",
+  "generated_at": "2026-12-15T07:02:11Z",
+  "installation_id": "a09ec022-a633-478c-a1ee-9a21926531c0",
   "integrity_flags": [],
-  "log_head_hash": "dc9bfb9cc7a02f859e0effbe101252bf450b06f21555c1552dd6bbf0e54f67f5",
-  "log_head_seq": 11,
-  "previous_commit": "bb573e76320f9ce26b591a2e36bc3f7ed2aa0203",
-  "previous_snapshot_hash": "7f3d087593871b0a8ac74df2822685387b90ccfee639a5558e95ab3ce92717e7",
+  "log_head_hash": "6f1ee80ee8db9ab647e627c40dfefec59431dfb0eb244f88d1eb7d52537e3b94",
+  "log_head_seq": 3,
+  "previous_commit": null,
+  "previous_snapshot_hash": "18ee186e2f9f3d0ffdf7955a593190527462a0fd582eafc24d3e794df0850844",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "e9065789-ede1-4d68-a851-4bedb45e543d",
+  "snapshot_id": "295bcb44-73d8-4270-8fa0-a737b6cf126e",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
       {
-        "earned_at": "2026-12-15T06:42:34Z",
+        "earned_at": "2026-12-15T07:02:09Z",
         "id": "first_steps"
       }
     ],
@@ -26,79 +26,55 @@
         "activities": [
           {
             "activity_id": "m1-app-run",
-            "attempts": 1,
-            "best_score": {
-              "max": 1,
-              "score": 1
-            },
-            "passed": true
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
           },
           {
             "activity_id": "m1-get-or-post",
-            "attempts": 2,
-            "best_score": {
-              "max": 1,
-              "score": 1
-            },
-            "passed": true
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
           },
           {
             "activity_id": "m1-html-order",
-            "attempts": 1,
-            "best_score": {
-              "max": 1,
-              "score": 1
-            },
-            "passed": true
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
           },
           {
             "activity_id": "m1-predict-decorator",
-            "attempts": 1,
-            "best_score": {
-              "max": 1,
-              "score": 1
-            },
-            "passed": true
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
           },
           {
             "activity_id": "m1-predict-dict-call",
-            "attempts": 2,
-            "best_score": {
-              "max": 1,
-              "score": 1
-            },
-            "passed": true
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
           },
           {
             "activity_id": "m1-status-codes",
-            "attempts": 1,
-            "best_score": {
-              "max": 4,
-              "score": 4
-            },
-            "passed": true
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
           },
           {
             "activity_id": "m1-step1-hello",
-            "attempts": 1,
-            "best_score": {
-              "max": 2,
-              "score": 2
-            },
-            "passed": true
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
           },
           {
             "activity_id": "m1-url-parts",
-            "attempts": 1,
-            "best_score": {
-              "max": 5,
-              "score": 5
-            },
-            "passed": true
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
           },
           {
             "activity_id": "m1-who-asks",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 1,
               "score": 1
@@ -106,7 +82,7 @@
             "passed": true
           }
         ],
-        "activities_passed": 9,
+        "activities_passed": 1,
         "activities_total": 9,
         "best_assessment": null,
         "module_id": "m1-web"
@@ -458,7 +434,7 @@
         "module_id": "m6-real-app"
       }
     ],
-    "xp_total": 99
+    "xp_total": 11
   },
   "work_files": []
 }
